@@ -1,0 +1,10 @@
+{
+  "note": "Bản sao real_only chạy seed 1 để ước lượng độ dao động của baseline trên 24 ảnh thật.",
+  "real": 1,
+  "synth": {"count": 0},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

@@ -1,0 +1,82 @@
+{
+  "name": "thu8",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Từ thu6, tăng synthetic lên 200 để kiểm lại xem khi có mosaic thì nhiều ảnh mô phỏng hơn có giúp không.",
+    "real": 1,
+    "synth": {
+      "count": 200
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "mosaic": 1.0
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 200,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 67,
+  "labels": "d9aac3c9c889",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 22,
+        "tp": 8,
+        "fp": 9,
+        "ap50": 39.1,
+        "recall": 36.4,
+        "precision": 47.1
+      },
+      "car": {
+        "support": 96,
+        "tp": 59,
+        "fp": 17,
+        "ap50": 70.1,
+        "recall": 61.5,
+        "precision": 77.6
+      },
+      "all": {
+        "support": 118,
+        "tp": 67,
+        "fp": 26,
+        "ap50": 54.6,
+        "recall": 56.8,
+        "precision": 72.0
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 1,
+        "ap50": 99.6,
+        "recall": 96.2,
+        "precision": 96.2
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 95.7
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 2,
+        "ap50": 99.8,
+        "recall": 97.9,
+        "precision": 95.9
+      }
+    }
+  }
+}

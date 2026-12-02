@@ -1,0 +1,10 @@
+{
+  "note": "Từ thu3, dán xe và người nhỏ cắt từ simulator vào 2 bản sao của ảnh thật train để model gặp nhiều vật nhỏ hơn.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {"fliplr": 0.5},
+  "offline": {"copies": 2, "apply_to": "real", "paste_car": 4, "paste_person": 2},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

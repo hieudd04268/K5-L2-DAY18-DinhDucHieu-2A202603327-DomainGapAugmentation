@@ -1,0 +1,10 @@
+{
+  "note": "Từ thu6, tăng iterations 400 lên 800 vì mosaic làm dữ liệu khó hơn, có thể model cần train lâu hơn.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {"fliplr": 0.5, "mosaic": 1.0},
+  "offline": {},
+  "iterations": 800,
+  "imgsz": 480,
+  "freeze": 10
+}
